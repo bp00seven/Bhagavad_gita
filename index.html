@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gita Guide — a calm, modern companion to explore the Bhagavad Gita's wisdom. All 18 chapters, core principles, search, and study tools.">
+  <meta name="theme-color" content="#faf7f2">
+  <meta property="og:title" content="Gita Guide — Bhagavad Gita Companion">
+  <meta property="og:description" content="Explore the philosophy and practical wisdom of the Bhagavad Gita.">
+  <meta property="og:type" content="website">
+  <title>Gita Guide — Bhagavad Gita Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            sand: { DEFAULT: '#faf7f2', dark: '#f0ebe3' },
+            earth: { DEFAULT: '#3d3429', muted: '#6b5e4f' },
+            sage: { DEFAULT: '#6b7f6a', light: '#8fa38e' },
+            gold: { DEFAULT: '#b8956a', soft: '#d4bc94' },
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+            display: ['Cormorant Garamond', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+<body class="min-h-screen flex flex-col bg-sand dark:bg-stone-950 text-earth dark:text-stone-200 font-sans antialiased motif-bg" data-base="">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="max-w-3xl">
+          <p class="text-sage dark:text-sage-light text-sm font-medium tracking-wide uppercase mb-4">A companion for new readers</p>
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-earth dark:text-stone-100 leading-tight">
+            Wisdom for the battlefield of life
+          </h1>
+          <p class="mt-6 text-lg text-earth-muted dark:text-stone-400 leading-relaxed max-w-2xl">
+            The Bhagavad Gita is a 700-verse dialogue between the warrior Arjuna and Krishna, his charioteer and guide. Spoken on the eve of a great war, it explores duty, action, devotion, and the nature of the Self — teachings as relevant today as they were thousands of years ago.
+          </p>
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a href="chapters/index.html" class="inline-flex items-center px-6 py-3 rounded-xl bg-sage text-white font-medium hover:bg-sage/90 transition-colors shadow-lg shadow-sage/20">
+              Start Your Journey
+              <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="principles.html" class="inline-flex items-center px-6 py-3 rounded-xl border border-sand-dark dark:border-stone-700 text-earth dark:text-stone-200 font-medium hover:bg-white dark:hover:bg-stone-900 transition-colors">
+              Explore Principles
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Context -->
+    <section class="py-16 bg-white/50 dark:bg-stone-900/30">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-3 gap-8">
+          <article class="p-6 rounded-2xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800">
+            <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-3">The Setting</h2>
+            <p class="text-sm text-earth-muted dark:text-stone-400 leading-relaxed">Part of the epic Mahabharata, the Gita unfolds on the field of Kurukshetra — a sacred plain where two armies stand ready for war. Arjuna, facing relatives and teachers on both sides, collapses in moral anguish.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800">
+            <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-3">Krishna & Arjuna</h2>
+            <p class="text-sm text-earth-muted dark:text-stone-400 leading-relaxed">Krishna serves as Arjuna's charioteer and spiritual teacher. What begins as counsel for a warrior becomes a universal guide to living with clarity, courage, and inner freedom.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800">
+            <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-3">Why It Matters</h2>
+            <p class="text-sm text-earth-muted dark:text-stone-400 leading-relaxed">The Gita addresses the human condition — conflict, fear, desire, and the search for meaning. Its teachings on karma, dharma, and self-knowledge speak across traditions and cultures.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verse of the day + progress -->
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-8">
+          <div id="verse-of-day" class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800">
+            <p class="text-sm text-earth-muted dark:text-stone-400">Loading verse of the day…</p>
+          </div>
+          <div class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800">
+            <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-4">Your Reading Journey</h2>
+            <div id="reading-progress"></div>
+            <p class="mt-4 text-sm text-earth-muted dark:text-stone-400">Progress is saved locally in your browser. Pick up where you left off anytime.</p>
+            <a href="chapters/index.html" class="inline-block mt-4 text-sm text-sage dark:text-sage-light hover:underline">Browse all 18 chapters →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick search -->
+    <section class="py-16 bg-sage/5 dark:bg-sage/10">
+      <div class="max-w-2xl mx-auto px-4 sm:px-6 text-center">
+        <h2 class="font-display text-2xl font-semibold text-earth dark:text-stone-100 mb-4">Search the Gita</h2>
+        <form id="home-search-form" class="flex gap-2" role="search">
+          <label for="home-search-input" class="sr-only">Search verses and principles</label>
+          <input type="search" id="home-search-input" placeholder="Try 'karma', 'equanimity', or '2.47'…"
+            class="flex-1 px-4 py-3 rounded-xl border border-sand-dark dark:border-stone-700 bg-white dark:bg-stone-900 text-earth dark:text-stone-200 placeholder:text-earth-muted/60 focus:outline-none focus:ring-2 focus:ring-sage/40">
+          <button type="submit" class="px-6 py-3 rounded-xl bg-sage text-white font-medium hover:bg-sage/90 transition-colors">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Principles preview -->
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between mb-8">
+          <div>
+            <h2 class="font-display text-3xl font-semibold text-earth dark:text-stone-100">Core Principles</h2>
+            <p class="mt-2 text-earth-muted dark:text-stone-400">Essential ideas explained in plain language</p>
+          </div>
+          <a href="principles.html" class="text-sm text-sage dark:text-sage-light hover:underline hidden sm:block">View all →</a>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <a href="principles.html#dharma" class="p-5 rounded-xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800 hover:border-sage/30 transition-colors">
+            <p class="font-devanagari text-gold dark:text-gold-soft text-sm">धर्म</p>
+            <p class="font-display text-lg font-semibold mt-1">Dharma</p>
+            <p class="text-xs text-earth-muted dark:text-stone-400 mt-2">Righteous duty aligned with your nature</p>
+          </a>
+          <a href="principles.html#karma" class="p-5 rounded-xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800 hover:border-sage/30 transition-colors">
+            <p class="font-devanagari text-gold dark:text-gold-soft text-sm">कर्म</p>
+            <p class="font-display text-lg font-semibold mt-1">Karma</p>
+            <p class="text-xs text-earth-muted dark:text-stone-400 mt-2">Action without attachment to results</p>
+          </a>
+          <a href="principles.html#bhakti" class="p-5 rounded-xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800 hover:border-sage/30 transition-colors">
+            <p class="font-devanagari text-gold dark:text-gold-soft text-sm">भक्ति</p>
+            <p class="font-display text-lg font-semibold mt-1">Bhakti</p>
+            <p class="text-xs text-earth-muted dark:text-stone-400 mt-2">Devotion and heartfelt surrender</p>
+          </a>
+          <a href="principles.html#atman" class="p-5 rounded-xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800 hover:border-sage/30 transition-colors">
+            <p class="font-devanagari text-gold dark:text-gold-soft text-sm">आत्मन्</p>
+            <p class="font-display text-lg font-semibold mt-1">Atman</p>
+            <p class="text-xs text-earth-muted dark:text-stone-400 mt-2">The eternal Self beyond body and mind</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/tools.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      GitaApp.mountLayout('home');
+      GitaTools.initVerseOfDay();
+      GitaSearch.initHomeSearch();
+    });
+  </script>
+</body>
+</html>

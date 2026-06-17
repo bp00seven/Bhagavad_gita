@@ -1,0 +1,170 @@
+[
+  {
+    "id": "dharma",
+    "name": "Dharma",
+    "sanskrit": "धर्म",
+    "summary": "Righteous duty, moral order, and the path aligned with one's nature and role in life.",
+    "definition": "Dharma is often translated as 'duty' or 'righteousness,' but it encompasses the natural law governing the universe and the ethical obligations of each individual. In the Gita, dharma is not rigid rule-following — it is living in harmony with your true nature (svadharma) while contributing to the welfare of the whole.",
+    "verses": [{"chapter": 2, "verse": 31}, {"chapter": 3, "verse": 35}, {"chapter": 18, "verse": 47}],
+    "applications": [
+      "At work: fulfill your responsibilities honestly rather than chasing shortcuts that conflict with your values.",
+      "In relationships: show up for the roles you have chosen — parent, partner, friend — with integrity.",
+      "When conflicted: ask not 'What do I want?' but 'What is the right action here, given my situation?'"
+    ],
+    "quote": "Better is one's own dharma, though imperfectly performed, than the dharma of another well performed."
+  },
+  {
+    "id": "karma",
+    "name": "Karma",
+    "sanskrit": "कर्म",
+    "summary": "Action and its consequences — the law that every deed shapes future experience.",
+    "definition": "Karma literally means 'action.' The Gita teaches that we are bound not by action itself but by attachment to its results. Selfless action (karma yoga) — performing duty without craving rewards — frees the mind from anxiety and spiritual bondage.",
+    "verses": [{"chapter": 2, "verse": 47}, {"chapter": 3, "verse": 19}, {"chapter": 4, "verse": 17}],
+    "applications": [
+      "Focus on doing excellent work rather than obsessing over promotions or recognition.",
+      "Notice when you act from fear of consequences vs. genuine care — the latter is cleaner karma.",
+      "Practice 'process over outcome' in creative projects, fitness, and learning."
+    ],
+    "quote": "You have a right to perform your prescribed duty, but you are not entitled to the fruits of action."
+  },
+  {
+    "id": "karma-yoga",
+    "name": "Karma Yoga",
+    "sanskrit": "कर्मयोग",
+    "summary": "The path of selfless action — doing your duty without attachment to results.",
+    "definition": "Karma Yoga is the discipline of transforming everyday activity into spiritual practice. By offering actions to a higher purpose and releasing grip on outcomes, the practitioner maintains inner peace while remaining fully engaged in life.",
+    "verses": [{"chapter": 2, "verse": 48}, {"chapter": 3, "verse": 9}, {"chapter": 5, "verse": 10}],
+    "applications": [
+      "Before a difficult task, set the intention: 'I will do my best and release the outcome.'",
+      "Volunteer or help others without keeping score of what you receive in return.",
+      "Treat routine chores as practice in mindfulness and non-attachment."
+    ],
+    "quote": "Perform your duty equipoised, abandoning all attachment to success or failure. Such equanimity is called Yoga."
+  },
+  {
+    "id": "bhakti",
+    "name": "Bhakti",
+    "sanskrit": "भक्ति",
+    "summary": "Devotion — love and surrender directed toward the Divine or the highest good.",
+    "definition": "Bhakti is heartfelt devotion that transforms the ordinary into the sacred. The Gita presents bhakti as accessible to everyone — regardless of background — and as the most direct path to union with the Divine when practiced with sincerity.",
+    "verses": [{"chapter": 9, "verse": 26}, {"chapter": 12, "verse": 2}, {"chapter": 18, "verse": 66}],
+    "applications": [
+      "Bring reverence to daily rituals — meals, morning routines, time in nature.",
+      "Practice gratitude as a form of devotion to life itself.",
+      "When overwhelmed, surrender the burden rather than carrying it alone."
+    ],
+    "quote": "Whoever offers Me with devotion a leaf, a flower, a fruit, or water — that I accept."
+  },
+  {
+    "id": "jnana",
+    "name": "Jnana",
+    "sanskrit": "ज्ञान",
+    "summary": "Knowledge of the Self — discriminating between the eternal and the temporary.",
+    "definition": "Jnana Yoga is the path of wisdom — using inquiry and discrimination (viveka) to see through illusion (maya) and recognize the eternal Self (atman) beyond body, mind, and circumstance.",
+    "verses": [{"chapter": 4, "verse": 34}, {"chapter": 13, "verse": 27}, {"chapter": 2, "verse": 16}],
+    "applications": [
+      "Ask regularly: 'Who is the one experiencing this thought or emotion?'",
+      "Study philosophy, psychology, or contemplative traditions to sharpen self-understanding.",
+      "Distinguish between problems you can solve with action and suffering caused by misidentification."
+    ],
+    "quote": "That which is unreal has no existence; that which is real never ceases to be."
+  },
+  {
+    "id": "yoga",
+    "name": "Yoga",
+    "sanskrit": "योग",
+    "summary": "Union — the integration of body, mind, and spirit toward liberation.",
+    "definition": "In the Gita, Yoga is far broader than physical postures. Krishna describes multiple yogas — karma (action), jnana (knowledge), bhakti (devotion), and dhyana (meditation) — all leading to the same goal: a steady mind united with the Divine.",
+    "verses": [{"chapter": 2, "verse": 48}, {"chapter": 6, "verse": 23}, {"chapter": 6, "verse": 47}],
+    "applications": [
+      "Choose the path that fits your temperament — active, intellectual, devotional, or contemplative.",
+      "See Yoga as a daily practice of re-centering, not a weekend activity.",
+      "Balance effort with surrender — both are needed."
+    ],
+    "quote": "Yoga is skill in action."
+  },
+  {
+    "id": "atman",
+    "name": "Atman",
+    "sanskrit": "आत्मन्",
+    "summary": "The individual Self — eternal, unchanging awareness behind body and mind.",
+    "definition": "Atman is the true Self — not the body, emotions, or thoughts, but the witnessing consciousness that persists through all change. Realizing the atman is the heart of the Gita's spiritual teaching.",
+    "verses": [{"chapter": 2, "verse": 20}, {"chapter": 2, "verse": 23}, {"chapter": 6, "verse": 5}],
+    "applications": [
+      "When anxious, remember: 'I am not this feeling — I am the one aware of it.'",
+      "Meditation helps touch the still point beneath mental noise.",
+      "Self-respect grows when you identify with your deepest nature, not your mistakes."
+    ],
+    "quote": "The soul is never born nor dies. It is not slain when the body is slain."
+  },
+  {
+    "id": "brahman",
+    "name": "Brahman",
+    "sanskrit": "ब्रह्मन्",
+    "summary": "The ultimate reality — infinite, formless ground of all existence.",
+    "definition": "Brahman is the absolute, all-pervading reality of which individual souls (atman) are expressions. The Gita teaches that realizing the unity of atman and Brahman is liberation (moksha).",
+    "verses": [{"chapter": 8, "verse": 3}, {"chapter": 14, "verse": 27}, {"chapter": 18, "verse": 54}],
+    "applications": [
+      "Contemplate interconnection — how your wellbeing is tied to others and the environment.",
+      "Moments of awe (art, nature, silence) can hint at something larger than the ego.",
+      "Reduce 'us vs. them' thinking by remembering shared underlying reality."
+    ],
+    "quote": "He who knows Brahman becomes Brahman."
+  },
+  {
+    "id": "maya",
+    "name": "Maya",
+    "sanskrit": "माया",
+    "summary": "Illusion or the creative power that veils ultimate reality.",
+    "definition": "Maya is the force that makes the transient world appear permanent and the separate self appear real. It is not 'unreal' in the sense of nonexistent — but misperceived. Wisdom is seeing through maya to what endures.",
+    "verses": [{"chapter": 7, "verse": 14}, {"chapter": 7, "verse": 25}, {"chapter": 18, "verse": 61}],
+    "applications": [
+      "Notice how strongly you believe stories the mind tells about past and future.",
+      "Material success feels permanent until it isn't — hold achievements lightly.",
+      "Question assumptions: 'Is this absolutely true, or just a habitual interpretation?'"
+    ],
+    "quote": "This divine energy of Mine, consisting of the three modes of nature, is difficult to overcome."
+  },
+  {
+    "id": "gunas",
+    "name": "Gunas",
+    "sanskrit": "गुण",
+    "summary": "The three qualities of nature — Sattva, Rajas, and Tamas — that shape all behavior.",
+    "definition": "All matter and mind are composed of three gunas: Sattva (clarity, harmony), Rajas (passion, activity), and Tamas (inertia, darkness). Understanding the gunas helps explain moods, motivations, and how to transcend them.",
+    "verses": [{"chapter": 14, "verse": 6}, {"chapter": 14, "verse": 7}, {"chapter": 14, "verse": 8}],
+    "applications": [
+      "Sattva: prioritize sleep, wholesome food, and calm environments when clarity is needed.",
+      "Rajas: channel restless energy into constructive action rather than compulsive scrolling.",
+      "Tamas: when stuck in inertia, start with the smallest possible step to build momentum."
+    ],
+    "quote": "Sattva, Rajas, and Tamas — these three gunas bind the imperishable soul to the body."
+  },
+  {
+    "id": "detachment",
+    "name": "Detachment (Vairagya)",
+    "sanskrit": "वैराग्य",
+    "summary": "Freedom from clinging — not indifference, but wise non-attachment.",
+    "definition": "Detachment in the Gita does not mean coldness or withdrawal from life. It means engaging fully while not being controlled by desire for gain or fear of loss. The detached person acts with clarity rather than compulsion.",
+    "verses": [{"chapter": 2, "verse": 56}, {"chapter": 6, "verse": 35}, {"chapter": 12, "verse": 17}],
+    "applications": [
+      "Enjoy good experiences without needing them to last forever.",
+      "Hold opinions lightly — be willing to update beliefs with new evidence.",
+      "In parenting or leadership, care deeply but don't try to control outcomes."
+    ],
+    "quote": "One whose mind is not shaken by adversity, who does not hanker after pleasures, and who is free from attachment, fear, and anger — such a person is called a sage of steady wisdom."
+  },
+  {
+    "id": "svadharma",
+    "name": "Svadharma",
+    "sanskrit": "स्वधर्म",
+    "summary": "One's own duty — the path aligned with your unique nature and circumstances.",
+    "definition": "Svadharma is the duty that arises from who you are — your talents, position, and context. The Gita argues that following your own dharma, even imperfectly, is superior to imitating another's path.",
+    "verses": [{"chapter": 3, "verse": 35}, {"chapter": 18, "verse": 47}],
+    "applications": [
+      "Resist comparing your life path to influencers or peers with different natures.",
+      "An artist's svadharma differs from a soldier's — both can be spiritually valid.",
+      "When torn between choices, ask: 'Which path is truly mine to walk?'"
+    ],
+    "quote": "It is far better to perform one's own dharma, though imperfectly, than another's dharma perfectly."
+  }
+]

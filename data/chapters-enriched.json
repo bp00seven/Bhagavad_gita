@@ -1,0 +1,155 @@
+[
+  {
+    "number": 1,
+    "themes": ["Moral crisis", "Duty vs. attachment", "The setting of Kurukshetra", "Arjuna's despair"],
+    "key_verses": [
+      {"verse": 1, "explanation": "The blind king Dhritarashtra asks what happened when both armies gathered on the sacred field of Kurukshetra — setting the stage for the entire dialogue."},
+      {"verse": 28, "explanation": "Arjuna sees his teachers, relatives, and friends on both sides and is overcome with grief, his limbs failing and his mind reeling."},
+      {"verse": 47, "explanation": "Arjuna sits down on his chariot, casts aside his bow, and refuses to fight — the moment that triggers Krishna's teaching."}
+    ]
+  },
+  {
+    "number": 2,
+    "themes": ["Immortality of the soul", "Karma Yoga", "Equanimity", "Self-realization", "The steady mind"],
+    "key_verses": [
+      {"verse": 14, "explanation": "Pleasure and pain come and go like seasons. The wise remain steady through both, undisturbed by the pairs of opposites."},
+      {"verse": 20, "explanation": "The soul is never born and never dies. It is eternal, indestructible — weapons cannot cut it, fire cannot burn it."},
+      {"verse": 47, "explanation": "The most famous verse: you have a right to action, but not to its fruits. Act without attachment to outcomes."},
+      {"verse": 48, "explanation": "Perform your duty with equanimity — success and failure are both part of the path. This even-mindedness is Yoga."},
+      {"verse": 50, "explanation": "A person established in wisdom casts off both good and bad deeds in this life. Devote yourself to Yoga — the art of skillful action."}
+    ]
+  },
+  {
+    "number": 3,
+    "themes": ["Selfless action", "Why action is necessary", "Lust and anger as enemies", "Leading by example"],
+    "key_verses": [
+      {"verse": 19, "explanation": "Perform action without attachment to results, for the sake of the welfare of the world. This is how great souls act."},
+      {"verse": 35, "explanation": "Better to do your own duty imperfectly than another's perfectly. Death in one's own dharma is better than another's path."},
+      {"verse": 42, "explanation": "The senses are superior to the body, mind superior to senses, intellect superior to mind — and the Self is beyond all."}
+    ]
+  },
+  {
+    "number": 4,
+    "themes": ["Transcendental knowledge", "Divine incarnation", "Sacrifice", "The enlightened teacher"],
+    "key_verses": [
+      {"verse": 7, "explanation": "Whenever dharma declines and unrighteousness rises, Krishna says he manifests to protect the good and restore balance."},
+      {"verse": 8, "explanation": "He appears age after age to establish righteousness — a promise that wisdom is never permanently lost."},
+      {"verse": 34, "explanation": "Learn truth by approaching a wise teacher with humility, sincere inquiry, and service. The realized souls can impart knowledge."}
+    ]
+  },
+  {
+    "number": 5,
+    "themes": ["Renunciation vs. action", "Inner peace", "Seeing God in all", "Detachment"],
+    "key_verses": [
+      {"verse": 29, "explanation": "Peace comes to one who sees God as the enjoyer of all sacrifices, the Lord of all worlds, and the friend of all beings."},
+      {"verse": 12, "explanation": "The embodied soul cannot completely renounce action, but one who renounces the fruits of action attains peace."}
+    ]
+  },
+  {
+    "number": 6,
+    "themes": ["Meditation", "Mind control", "The yogi", "Self-discipline"],
+    "key_verses": [
+      {"verse": 5, "explanation": "You must lift yourself by your own self — do not degrade yourself. The mind can be your greatest friend or your worst enemy."},
+      {"verse": 35, "explanation": "The mind is restless and hard to control, but it can be mastered through practice and detachment — with patience and persistence."},
+      {"verse": 47, "explanation": "Among all yogis, the one who worships with inner faith and devotion is considered most united with Krishna."}
+    ]
+  },
+  {
+    "number": 7,
+    "themes": ["Material and spiritual nature", "Four types of devotees", "Divine and demonic qualities", "Knowledge of God"],
+    "key_verses": [
+      {"verse": 16, "explanation": "Four kinds of people turn to God: the distressed, the seeker of knowledge, the seeker of worldly gain, and the wise."},
+      {"verse": 19, "explanation": "After many births, the wise soul realizes that everything is God and surrenders fully — such a soul is very rare."}
+    ]
+  },
+  {
+    "number": 8,
+    "themes": ["The imperishable Brahman", "Death and remembrance", "The path at death", "Devotion"],
+    "key_verses": [
+      {"verse": 6, "explanation": "Whatever state of being one remembers at death, that state one attains — shaped by one's lifelong thoughts and habits."},
+      {"verse": 7, "explanation": "Remember Me always and fight. With mind and intellect devoted to Me, you will surely come to Me."}
+    ]
+  },
+  {
+    "number": 9,
+    "themes": ["Royal secret of knowledge", "Universal accessibility", "Devotion", "Divine impartiality"],
+    "key_verses": [
+      {"verse": 22, "explanation": "Those who worship with devotion are cared for — Krishna carries what they lack and preserves what they have."},
+      {"verse": 26, "explanation": "Even a leaf, a flower, fruit, or water offered with devotion is accepted — God values the sincerity of the heart."},
+      {"verse": 29, "explanation": "Krishna is equally present in all beings — none are hateful or dear to Him. Those who worship with devotion dwell in Him."}
+    ]
+  },
+  {
+    "number": 10,
+    "themes": ["Divine glories", "Manifestations of God", "Vibhuti", "Source of all excellence"],
+    "key_verses": [
+      {"verse": 41, "explanation": "Whatever is glorious, prosperous, or powerful in the world springs from a spark of Krishna's splendor."},
+      {"verse": 20, "explanation": "Krishna is the Self seated in the hearts of all beings — the beginning, middle, and end of all."}
+    ]
+  },
+  {
+    "number": 11,
+    "themes": ["Universal form", "Cosmic vision", "Awe and terror", "Devotion beyond form"],
+    "key_verses": [
+      {"verse": 32, "explanation": "In the cosmic form, Krishna reveals himself as Time, the great destroyer — all warriors are already slain by His will."},
+      {"verse": 55, "explanation": "Whoever acts for Krishna, loves Him, and is free from attachment — such a person comes to Krishna."}
+    ]
+  },
+  {
+    "number": 12,
+    "themes": ["Bhakti Yoga", "Qualities of a devotee", "Paths of worship", "Compassion"],
+    "key_verses": [
+      {"verse": 13, "explanation": "The devotee who bears no ill will, is compassionate, free from ego and possessiveness, and equal in pleasure and pain is dear to Krishna."},
+      {"verse": 12, "explanation": "Better than mechanical practice is knowledge; better than knowledge is meditation; better than meditation is renunciation of fruits — peace follows renunciation."}
+    ]
+  },
+  {
+    "number": 13,
+    "themes": ["Field and knower of the field", "Prakriti and Purusha", "Discrimination", "The twenty elements"],
+    "key_verses": [
+      {"verse": 27, "explanation": "One who sees the Supreme Lord equally present in all beings, imperishable within the perishable, truly sees."},
+      {"verse": 28, "explanation": "Seeing the Lord everywhere, one does not injure the Self by the self — and thus reaches the supreme goal."}
+    ]
+  },
+  {
+    "number": 14,
+    "themes": ["Three gunas", "Sattva, Rajas, Tamas", "Transcending qualities", "Light and darkness"],
+    "key_verses": [
+      {"verse": 6, "explanation": "Sattva binds through attachment to happiness and knowledge; Rajas binds through passion and craving; Tamas binds through ignorance and delusion."},
+      {"verse": 26, "explanation": "One who serves Krishna with unwavering devotion crosses beyond the three gunas and becomes fit for union with Brahman."}
+    ]
+  },
+  {
+    "number": 15,
+    "themes": ["The eternal tree", "The imperishable abode", "The individual soul", "Purushottama"],
+    "key_verses": [
+      {"verse": 7, "explanation": "An eternal fragment of Krishna lives in the body, drawing in the senses like the wind carrying scents from flowers."},
+      {"verse": 15, "explanation": "Krishna is the light beyond darkness. Knowing Him, one goes beyond death. There is no other path to immortality."}
+    ]
+  },
+  {
+    "number": 16,
+    "themes": ["Divine and demonic natures", "Fearlessness and humility", "Lust, anger, greed", "Character"],
+    "key_verses": [
+      {"verse": 1, "explanation": "Fearlessness, purity, steadfastness in knowledge, charity, self-control, sacrifice, study — these mark the divine nature."},
+      {"verse": 21, "explanation": "Three gates to hell: lust, anger, and greed. Renounce these three to walk the path to the highest good."}
+    ]
+  },
+  {
+    "number": 17,
+    "themes": ["Three types of faith", "Food, sacrifice, austerity", "Om Tat Sat", "Sincerity in practice"],
+    "key_verses": [
+      {"verse": 3, "explanation": "The faith of every person conforms to their nature. A person is made of their faith — as their faith is, so are they."},
+      {"verse": 14, "explanation": "Sacrifice, charity, and austerity should be performed without expectation of reward — this is true sattvic action."}
+    ]
+  },
+  {
+    "number": 18,
+    "themes": ["Summary of all teachings", "Renunciation of fruits", "Surrender", "The final instruction"],
+    "key_verses": [
+      {"verse": 47, "explanation": "Better is one's own dharma, even if imperfect, than another's dharma perfectly performed. Death in one's own dharma is better."},
+      {"verse": 63, "explanation": "Krishna tells Arjuna to reflect deeply on what has been said, then do as he wishes — the teaching respects free will."},
+      {"verse": 66, "explanation": "The ultimate promise: abandon all dharmas and surrender to Krishna alone. He will free you from all sins — do not grieve."}
+    ]
+  }
+]

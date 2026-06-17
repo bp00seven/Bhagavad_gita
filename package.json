@@ -1,0 +1,10 @@
+{
+  "name": "gita-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A calm companion for exploring the Bhagavad Gita",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npm run dev"
+  }
+}

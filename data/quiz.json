@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is the central teaching of Karma Yoga?",
+    "options": ["Avoid all action", "Act without attachment to results", "Only meditate", "Renounce the world completely"],
+    "correct": 1,
+    "reflection": "Consider one area of your life where you could release your grip on outcomes while still giving your best effort."
+  },
+  {
+    "question": "According to Chapter 2, what is true about the soul (atman)?",
+    "options": ["It dies with the body", "It is born and reborn each day", "It is eternal and indestructible", "It does not exist"],
+    "correct": 2,
+    "reflection": "How might remembering your eternal nature change how you respond to temporary setbacks?"
+  },
+  {
+    "question": "What are the three gunas?",
+    "options": ["Body, mind, spirit", "Sattva, Rajas, Tamas", "Past, present, future", "Karma, jnana, bhakti"],
+    "correct": 1,
+    "reflection": "Which guna seems dominant in your mood today? What small action could shift you toward sattva?"
+  },
+  {
+    "question": "What does Krishna promise in the famous verse 18.66?",
+    "options": ["Wealth and fame", "Freedom from all sins through surrender", "Victory in battle only", "Escape from all duty"],
+    "correct": 1,
+    "reflection": "What would it mean for you to 'surrender' your deepest worry to something greater than yourself?"
+  },
+  {
+    "question": "Why does Arjuna refuse to fight at the start of the Gita?",
+    "options": ["He is physically injured", "He is overcome with grief at killing relatives", "Krishna told him not to", "He has lost his weapons"],
+    "correct": 1,
+    "reflection": "Have you ever faced a duty so painful that avoidance felt like the only moral choice?"
+  },
+  {
+    "question": "What does 'svadharma' mean?",
+    "options": ["Universal law", "One's own duty aligned with nature", "Religious ritual", "Divine punishment"],
+    "correct": 1,
+    "reflection": "Are you living your svadharma, or trying to walk someone else's path?"
+  },
+  {
+    "question": "Which path does the Gita say is accessible to everyone through sincere devotion?",
+    "options": ["Bhakti Yoga", "Only ascetic renunciation", "Only scholarly study", "Only warrior duty"],
+    "correct": 0,
+    "reflection": "What could devotion look like in your daily life without requiring any religious framework?"
+  },
+  {
+    "question": "What is the setting of the Bhagavad Gita?",
+    "options": ["A palace in Hastinapura", "The battlefield of Kurukshetra", "A forest hermitage", "Mount Kailash"],
+    "correct": 1,
+    "reflection": "The Gita teaches that profound wisdom can arise in the midst of crisis, not only in peaceful retreat."
+  }
+]

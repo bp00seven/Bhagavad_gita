@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Gita Guide — sources, translations, credits, and further reading for the Bhagavad Gita.">
+  <title>About & Sources — Gita Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Noto+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            sand: { DEFAULT: '#faf7f2', dark: '#f0ebe3' },
+            earth: { DEFAULT: '#3d3429', muted: '#6b5e4f' },
+            sage: { DEFAULT: '#6b7f6a', light: '#8fa38e' },
+            gold: { DEFAULT: '#b8956a', soft: '#d4bc94' },
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+            display: ['Cormorant Garamond', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+<body class="min-h-screen flex flex-col bg-sand dark:bg-stone-950 text-earth dark:text-stone-200 font-sans antialiased motif-bg" data-base="">
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-1">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <header class="mb-10">
+        <h1 class="font-display text-3xl sm:text-4xl font-semibold text-earth dark:text-stone-100">About & Sources</h1>
+        <p class="mt-3 text-earth-muted dark:text-stone-400">Credits, translation notes, and suggestions for going deeper.</p>
+      </header>
+
+      <div class="prose-custom space-y-10 text-earth dark:text-stone-300 leading-relaxed">
+        <section>
+          <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-3">About This Site</h2>
+          <p>Gita Guide is a calm, accessible companion for readers new to the Bhagavad Gita. It presents chapter summaries, key verses with plain-language explanations, core philosophical concepts, and study tools — all designed to encourage personal reflection rather than prescribe a single interpretation.</p>
+          <p class="mt-3">The tone is universal and practical: wisdom for everyday life, respecting the source without heavy academic or devotional bias.</p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-3">Translations & Text Sources</h2>
+          <ul class="space-y-4 text-sm">
+            <li class="p-4 rounded-xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800">
+              <strong class="text-earth dark:text-stone-200">Primary English translation:</strong> Swami Sivananda (The Bhagavad Gita, Divine Life Society). Widely used scholarly translation.
+            </li>
+            <li class="p-4 rounded-xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800">
+              <strong class="text-earth dark:text-stone-200">Comparison translation:</strong> Shri Purohit Swami (1935). A classic English rendering in the public domain.
+            </li>
+            <li class="p-4 rounded-xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800">
+              <strong class="text-earth dark:text-stone-200">Sanskrit & transliteration:</strong> From the open <a href="https://github.com/gita/gita" class="text-sage dark:text-sage-light hover:underline" rel="noopener">gita/gita</a> dataset (The Unlicense).
+            </li>
+            <li class="p-4 rounded-xl bg-white dark:bg-stone-900 border border-sand-dark dark:border-stone-800">
+              <strong class="text-earth dark:text-stone-200">Chapter summaries:</strong> Adapted from the gita/gita project and standard Gita commentarial tradition.
+            </li>
+          </ul>
+          <p class="mt-4 text-sm text-earth-muted dark:text-stone-400">
+            <strong>Note:</strong> Popular translations by Swami Prabhupada (ISKCON) and Eknath Easwaran are copyrighted and are not included here. This site uses translations that are freely available for educational use.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-3">Public Domain</h2>
+          <p class="text-sm">The original Bhagavad Gita (Sanskrit text) is an ancient scripture without copyright. English translations vary — those used here are from sources permitting redistribution. Curated summaries, explanations, and site design are original to Gita Guide.</p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-3">Further Reading</h2>
+          <ul class="space-y-2 text-sm text-earth-muted dark:text-stone-400">
+            <li>• Edwin Arnold — <em>The Song Celestial</em> (1885, public domain poetic translation)</li>
+            <li>• Mohandas Gandhi — <em>The Bhagavad Gita According to Gandhi</em></li>
+            <li>• Eknath Easwaran — <em>The Bhagavad Gita</em> (accessible modern commentary; copyrighted)</li>
+            <li>• Ravi Ravindra — <em>The Wisdom of the Gita for Daily Living</em></li>
+            <li>• Online: <a href="https://bhagavadgita.io" class="text-sage dark:text-sage-light hover:underline" rel="noopener">BhagavadGita.io</a> · <a href="https://www.sacred-texts.com/hin/gita/" class="text-sage dark:text-sage-light hover:underline" rel="noopener">Sacred Texts Archive</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-3">Technical</h2>
+          <p class="text-sm text-earth-muted dark:text-stone-400">Fully static HTML, Tailwind CSS, and vanilla JavaScript. No build step required for deployment. Reading progress and bookmarks use localStorage. To rebuild verse data from source: <code class="px-1.5 py-0.5 rounded bg-sand-dark dark:bg-stone-800 text-xs">python3 scripts/build-data.py</code></p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-xl font-semibold text-earth dark:text-stone-100 mb-3">Customize Branding</h2>
+          <p class="text-sm text-earth-muted dark:text-stone-400">Update your name and website link in <code class="px-1.5 py-0.5 rounded bg-sand-dark dark:bg-stone-800 text-xs">assets/js/app.js</code> (<code class="text-xs">GitaApp.SITE</code> object).</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => GitaApp.mountLayout('about'));
+  </script>
+</body>
+</html>
